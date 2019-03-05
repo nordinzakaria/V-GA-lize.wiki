@@ -38,6 +38,7 @@ The GA data file is assumed to be in the following format (ignore new lines, cur
             }
 
 An example data file is as follows, for a GA with float-type genes, 1 fitness value named "Quality", to be inverted, 1 population, 2 generations, and 1 cluster and 3 individuals (each with 2 genes) at each generation:
+
 {
 0 
 1 Quality 1
