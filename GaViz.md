@@ -13,12 +13,11 @@ An individual contains <numfitness> values, and comprises of <numgenes> genes. <
 The fitness values in a dataset can be inverted: value = max_value - value.  To do so the <invert_fitness> is set to 1 for a fitness value;  0 indicates no inversion.
 
 The data type <chromosome-type> of each gene in the data can be one of the following integers:
-            0 :  FLOAT
-            1 :  INTEGER
-            2 :  DOUBLE
-            3 :  CHAR
-            4 :  STRING
-
+* 0 :  FLOAT
+* 1 :  INTEGER
+* 2 :  DOUBLE
+* 3 :  CHAR
+* 4 :  STRING
 
 The GA data file is assumed to be in the following format (ignore new lines, curly brackets and indentation - those are just to make the following readable):
 
@@ -39,16 +38,16 @@ The GA data file is assumed to be in the following format (ignore new lines, cur
             }
 
 An example data file is as follows, for a GA with float-type genes, 1 fitness value named "Quality", to be inverted, 1 population, 2 generations, and 1 cluster and 3 individuals (each with 2 genes) at each generation:
-0 
-1 Quality 1 
-1 
-2 
-1 3 
-0.4 0 -1 -1 2 0.1 0.2
-0.25 1 -1 -1 2 0.12 0.3
-0.1 2 -1 -1 2 0.01 0.3
-1 3 
-0.5 0 0 1 2 0.12 0.21
-0.3 1 1 2 2 0.22 0.13
-0.1 2 0 2 2 0.31 0.23
+`0 `
+`1 Quality 1 `
+`1 `
+`2 `
+`1 3 `
+`0.4 0 -1 -1 2 0.1 0.2`
+`0.25 1 -1 -1 2 0.12 0.3`
+`0.1 2 -1 -1 2 0.01 0.3`
+`1 3 `
+`0.5 0 0 1 2 0.12 0.21`
+`0.3 1 1 2 2 0.22 0.13`
+`0.1 2 0 2 2 0.31 0.23`
 
