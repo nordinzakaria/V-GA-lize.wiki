@@ -52,3 +52,4 @@ An example data file is as follows, for a GA with float-type genes, 1 fitness va
     0.3 1 1 2 2 0.22 0.13
     0.1 2 0 2 2 0.31 0.23
 
+
