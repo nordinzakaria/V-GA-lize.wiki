@@ -1,1 +1,1 @@
-Welcome to the GaViz wiki!
+Welcome to the V-GA-lize wiki!
